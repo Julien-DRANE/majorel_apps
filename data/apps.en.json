@@ -168,5 +168,22 @@
     ],
     "play": "https://play.google.com/store/apps/details?id=com.majorel.portail",
     "privacy": "https://portailmath-f14d4.web.app/"
+  },
+  {
+    "id": "com.majorel.simulpret",
+    "slug": "simulpret",
+    "name": "SimulPret",
+    "category": "Finance",
+    "summary": "A loan and debt ratio simulator.",
+    "description": "SimulPret helps you simulate a bank loan and calculate a debt ratio.",
+    "icon": "assets/apps/simulpret/icone.webp",
+    "screenshots": [
+      "assets/apps/simulpret/capture-1.webp",
+      "assets/apps/simulpret/capture-2.webp",
+      "assets/apps/simulpret/capture-3.webp",
+      "assets/apps/simulpret/capture-4.webp"
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.majorel.simulpret",
+    "privacy": "https://simulpret-ad7bf.web.app/"
   }
 ]
