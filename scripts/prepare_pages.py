@@ -9,5 +9,13 @@ Path('sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset 
 Path('robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n',encoding='utf-8')
 
 p=Path('index.html')
-s=p.read_text(encoding='utf-8').replace('content="assets/og.png"', 'content="'+base+'assets/og.png"').replace('<meta property="og:type"', '<link rel="canonical" href="'+base+'"><meta property="og:url" content="'+base+'"><meta property="og:type"')
+s=p.read_text(encoding='utf-8').replace('content="assets/og.png"', 'content="'+base+'assets/og.png"').replace('</head>', '<link rel="canonical" href="'+base+'"><meta property="og:url" content="'+base+'"></head>')
 p.write_text(s,encoding='utf-8')
+
+# English pages live beneath /en/; social previews need an absolute image URL.
+p = Path('en/index.html')
+if p.exists():
+    s = p.read_text(encoding='utf-8')
+    s = s.replace('content="assets/og.png"', 'content="' + base + 'assets/og.png"')
+    s = s.replace('</head>', '<link rel="canonical" href="' + base + 'en/"><meta property="og:url" content="' + base + 'en/"></head>')
+    p.write_text(s, encoding='utf-8')

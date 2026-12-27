@@ -1,0 +1,172 @@
+[
+  {
+    "id": "com.majorel.bottle_flip_battle",
+    "slug": "bottle_flip_battle",
+    "name": "Bottle Flip Battle",
+    "category": "Arcade",
+    "summary": "Flip, climb and master bottles with unique physics.",
+    "description": "A fast-paced bottle-flipping game where every bottle has its own shape, behaviour and physics. Hone your throws, land precise flips and unlock bottles.\n\nPlay through Campaign worlds, climb three platforms in Ascension, or test your skills in Endless mode. Earn coins and rewards, adjust bottle fill levels and progress through vibrant environments. Portrait controls make it easy to start, with plenty of room to master your technique.",
+    "icon": "assets/apps/bottle_flip_battle/icone.webp",
+    "screenshots": [
+      "assets/apps/bottle_flip_battle/capture-1.webp",
+      "assets/apps/bottle_flip_battle/capture-2.webp",
+      "assets/apps/bottle_flip_battle/capture-3.webp",
+      "assets/apps/bottle_flip_battle/capture-4.webp"
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.majorel.bottle_flip_battle",
+    "privacy": "https://bottle-flip-battle.web.app/privacy"
+  },
+  {
+    "id": "com.majorel.scrabble_app",
+    "slug": "scrabble_app",
+    "name": "Blescra",
+    "category": "Word games",
+    "summary": "A word game against the computer or friends online.",
+    "description": "Enjoy word games your way: play solo against the computer, share a device with another player or invite friends to an online room. Join using a room code and manage a friends list.\n\nPlace letters on bonus squares, validate words, exchange tiles or pass your turn. The game offers French, English and Spanish dictionaries, classic and modern boards, light and dark themes, statistics, online solo-game saving and optional invitations and turn notifications.",
+    "icon": "assets/apps/scrabble_app/icone.webp",
+    "screenshots": [
+      "assets/apps/scrabble_app/capture-1.webp",
+      "assets/apps/scrabble_app/capture-2.webp",
+      "assets/apps/scrabble_app/capture-3.webp",
+      "assets/apps/scrabble_app/capture-4.webp"
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.majorel.scrabble_app",
+    "privacy": "https://scrabble-app-9af92.web.app/privacy.html"
+  },
+  {
+    "id": "com.majorel.stopmotion",
+    "slug": "stopmotion",
+    "name": "Stop Motion App",
+    "category": "Video players & editors",
+    "summary": "Create your own stop-motion films, frame by frame.",
+    "description": "Bring your ideas to life with Stop Motion App. Capture frames with your camera, preview your animation, adjust the playback speed and export an MP4 video.\n\nDesigned for beginners, enthusiasts, classrooms and creative projects, the app helps you animate drawings, figurines and everyday objects directly on your phone.",
+    "icon": "assets/apps/stopmotion/icone.webp",
+    "screenshots": [
+      "assets/apps/stopmotion/capture-1.webp",
+      "assets/apps/stopmotion/capture-2.webp",
+      "assets/apps/stopmotion/capture-3.webp",
+      "assets/apps/stopmotion/capture-4.webp"
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.majorel.stopmotion",
+    "privacy": "https://simulpret-ad7bf.web.app/"
+  },
+  {
+    "id": "fr.academie.agenda",
+    "slug": "agenda",
+    "name": "Agenda Zimbra",
+    "category": "Productivity",
+    "summary": "Connect your Zimbra calendar and view it on Android.",
+    "description": "Access and synchronise your Zimbra calendar on Android using the built-in CalDAV client, without installing DAVx5. Designed for compatible academic, professional and other CalDAV servers.\n\nEnter your server URL and credentials to connect; automatic synchronisation and a straightforward interface help you follow your events. Check your CalDAV URL, credentials and SSL settings if you have trouble connecting.",
+    "icon": "assets/apps/agenda/icone.webp",
+    "screenshots": [
+      "assets/apps/agenda/capture-1.webp",
+      "assets/apps/agenda/capture-2.webp",
+      "assets/apps/agenda/capture-3.webp",
+      "assets/apps/agenda/capture-4.webp"
+    ],
+    "play": "https://play.google.com/store/apps/details?id=fr.academie.agenda",
+    "privacy": "https://simulpret-ad7bf.web.app/"
+  },
+  {
+    "id": "com.majorel.starsys",
+    "slug": "starsys",
+    "name": "Système solaire",
+    "category": "Education",
+    "summary": "Explore the solar system in 3D and view the sky around you.",
+    "description": "Explore an interactive 3D solar system and use the live-sky view to locate celestial bodies from your position. Rotate, zoom, select objects and discover facts about the Sun, planets, major moons and asteroids.\n\nChange the date or accelerate time to observe planetary positions. Device orientation connects the model to the sky above you. A visual learning tool for students, teachers, families and astronomy enthusiasts.",
+    "icon": "assets/apps/starsys/icone.webp",
+    "screenshots": [
+      "assets/apps/starsys/capture-1.webp",
+      "assets/apps/starsys/capture-2.webp",
+      "assets/apps/starsys/capture-3.webp",
+      "assets/apps/starsys/capture-4.webp"
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.majorel.starsys",
+    "privacy": "https://simulpret-ad7bf.web.app/"
+  },
+  {
+    "id": "com.majorel.grille",
+    "slug": "grille",
+    "name": "Grillé !",
+    "category": "Casual",
+    "summary": "A multiplayer party game of bluffing and deduction.",
+    "description": "Each round of Grillé! brings a new deduction challenge. Play as an Investigator, a Hidden player or the mysterious Silent player, and rely on observation to survive or mislead the others.\n\nEnjoy quick games with friends or family, a points system and a clear, easy-to-use interface.",
+    "icon": "assets/apps/grille/icone.webp",
+    "screenshots": [
+      "assets/apps/grille/capture-1.webp",
+      "assets/apps/grille/capture-2.webp",
+      "assets/apps/grille/capture-3.webp",
+      "assets/apps/grille/capture-4.webp"
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.majorel.grille",
+    "privacy": "https://simulpret-ad7bf.web.app/"
+  },
+  {
+    "id": "com.majorel.api",
+    "slug": "api",
+    "name": "Ma météo",
+    "category": "Weather",
+    "summary": "Weather forecasts, altitude, humidity and atmospheric pressure.",
+    "description": "Check current weather, detailed forecasts and marine conditions for your location or other cities. The app offers a dark theme, interactive maps, two weather models, an altimeter, humidity and atmospheric pressure readings.",
+    "icon": "assets/apps/api/icone.webp",
+    "screenshots": [
+      "assets/apps/api/capture-1.webp",
+      "assets/apps/api/capture-2.webp",
+      "assets/apps/api/capture-3.webp",
+      "assets/apps/api/capture-4.webp"
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.majorel.api",
+    "privacy": "https://simulpret-ad7bf.web.app/"
+  },
+  {
+    "id": "com.majorel.decibel",
+    "slug": "decibel",
+    "name": "Sonomètre / Décibel mètre",
+    "category": "Tools",
+    "summary": "Measure and explore the sound around you.",
+    "description": "Turn your phone into a sound-level meter. Use the microphone to monitor noise in real time, follow sound levels and adjust calibration settings.\n\nA clear interface for students, teachers and anyone interested in their acoustic environment. The app is free, does not require registration and works offline after installation.",
+    "icon": "assets/apps/decibel/icone.webp",
+    "screenshots": [
+      "assets/apps/decibel/capture-1.webp",
+      "assets/apps/decibel/capture-2.webp",
+      "assets/apps/decibel/capture-3.webp",
+      "assets/apps/decibel/capture-4.webp"
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.majorel.decibel",
+    "privacy": "https://simulpret-ad7bf.web.app/"
+  },
+  {
+    "id": "com.majorel.yoky",
+    "slug": "yoky",
+    "name": "Yuki",
+    "category": "Food & drink",
+    "summary": "Scan, analyse and play with your food products.",
+    "description": "Scan food-product barcodes and explore a combined score based on nutrients, additives, NOVA processing level, estimated carbon footprint and distance from the product’s country of origin. Results include visual scores and explanations.",
+    "icon": "assets/apps/yoky/icone.webp",
+    "screenshots": [
+      "assets/apps/yoky/capture-1.webp",
+      "assets/apps/yoky/capture-2.webp",
+      "assets/apps/yoky/capture-3.webp",
+      "assets/apps/yoky/capture-4.webp"
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.majorel.yoky",
+    "privacy": "https://yuki-c72d8.web.app/privacy-policy"
+  },
+  {
+    "id": "com.majorel.portail",
+    "slug": "portail",
+    "name": "Portail Maths",
+    "category": "Puzzle",
+    "summary": "Have fun with maths!",
+    "description": "Explore maths through interactive games and challenges covering calculation, estimation and geometric shapes. Different difficulty levels and scoreboards let learners follow their progress. Designed for students, teachers, families and maths enthusiasts.",
+    "icon": "assets/apps/portail/icone.webp",
+    "screenshots": [
+      "assets/apps/portail/capture-1.webp",
+      "assets/apps/portail/capture-2.webp",
+      "assets/apps/portail/capture-3.webp",
+      "assets/apps/portail/capture-4.webp"
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.majorel.portail",
+    "privacy": "https://portailmath-f14d4.web.app/"
+  }
+]
